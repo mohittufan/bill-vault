@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import './App.css';
 
-const API_BASE = 'http://localhost:5000/api/bills';
+const API_BASE = 'https://bill-vault-api.onrender.com/api/bills';
 const ADMIN_PASSCODE = 'admin123'; // Change this to your preferred password
 
 const FOLDERS = [

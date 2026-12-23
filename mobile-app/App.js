@@ -11,7 +11,7 @@ import * as Notifications from 'expo-notifications';
 import DateTimePicker from '@react-native-community/datetimepicker';
 import axios from 'axios';
 
-const API_URL = 'http://192.168.1.3:5000/api/bills';
+const API_URL = 'https://bill-vault-api.onrender.com/api/bills';
 const USER_ID = 'demo_user_1';
 
 const FOLDERS = [
